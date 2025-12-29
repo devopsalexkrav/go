@@ -1,0 +1,30 @@
+# Бинарные файлы
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Скомпилированные файлы Go
+*.test
+*.out
+
+# Папка с зависимостями Go
+vendor/
+
+# Файлы IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Переменные окружения
+.env
+
+# Логи
+*.log
+
+# OS файлы
+.DS_Store
+Thumbs.db
